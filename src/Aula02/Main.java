@@ -52,3 +52,4 @@ void main() {
         System.out.println("Média: " + medias.get(i));
         System.out.println("*******");
     }}
+
